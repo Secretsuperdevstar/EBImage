@@ -9,6 +9,6 @@
 #include "common.h"
 
 extern "C" {
-     SEXP distMap(SEXP rimage, SEXP alg);
+    SEXP distMap(SEXP rimage, SEXP alg);
 };
 
