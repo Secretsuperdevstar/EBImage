@@ -1,5 +1,5 @@
 /* ============================================================================
- * Object Count algorithm
+ * Image 2D processing algorithms
  * - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
  * Copyright: Oleg Sklyar, 2005
  *            European Bioinformatics Institute; Bioconductor.org
@@ -10,6 +10,5 @@
 
 extern "C" {
      SEXP objectCount(SEXP rimage, SEXP rOrigImage, SEXP params);
-/*     SEXP nn(SEXP x);*/
 };
 

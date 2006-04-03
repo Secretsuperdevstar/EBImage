@@ -194,7 +194,7 @@ inline void lz_dist_map(double * data, int& ncol, int& nrow) {
                 eqEnd = eq2End;
                 wqIni = 0;
                 eqIni = 0;
-                inc += 1; // TODO 2;
+                inc += 2;
             }
             ptr += ncol;
         }
